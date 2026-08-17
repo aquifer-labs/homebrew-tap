@@ -10,13 +10,13 @@ class Artesian < Formula
   on_macos do
     on_arm do
       url "https://github.com/aquifer-labs/artesian/releases/download/v0.5.11/artesian-0.5.11-aarch64-apple-darwin.tar.gz"
-      sha256 "2dbeba104e5ccf6367019b4e0d756232b155bc54dec771a17729ae45acfae69a"
+      sha256 "fa4ed07d14db017c69428e14ddedf551bebe7a66595350cf3833a2c9003b2fb1"
     end
   end
   on_linux do
     on_intel do
       url "https://github.com/aquifer-labs/artesian/releases/download/v0.5.11/artesian-0.5.11-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "57c45acf3a3846f5665636ba4a915d556f36c444eb9e5943838073e440e1e564"
+      sha256 "94c368f7caf74d739f4567969d41430d5cb7b48b2da78d32b4aabce3851d9cbe"
     end
   end
 
