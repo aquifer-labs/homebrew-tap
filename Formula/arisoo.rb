@@ -1,15 +1,15 @@
 class Arisoo < Formula
   desc "Native Swift 6.4 Data Lakehouse Engine for DuckDB and DuckLake"
   homepage "https://github.com/aquifer-labs/arisoo"
-  version "0.5.0"
+  version "0.5.1"
   license "MIT"
 
   depends_on "duckdb"
 
   on_macos do
     on_arm do
-      url "https://github.com/aquifer-labs/arisoo/releases/download/v0.5.0/arisoo-0.5.0-arm64-apple-darwin.tar.gz"
-      sha256 "57b63f651af2fa018f39e47f9eb2d6a31d2abb686b0daea64c4110018323b3d8"
+      url "https://github.com/aquifer-labs/arisoo/releases/download/v0.5.1/arisoo-0.5.1-arm64-apple-darwin.tar.gz"
+      sha256 "7e048f53b045075d0a28b759707e119581c1e60fcfcaa31cd7051960d5fffe15"
     end
   end
 
@@ -18,6 +18,6 @@ class Arisoo < Formula
   end
 
   test do
-    assert_match "arisoo 0.5.0", shell_output("#{bin}/arisoo version")
+    assert_match "arisoo 0.5.1", shell_output("#{bin}/arisoo version")
   end
 end
