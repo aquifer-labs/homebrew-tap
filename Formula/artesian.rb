@@ -1,7 +1,7 @@
 class Artesian < Formula
   desc "Memory control plane for AI agent loops"
   homepage "https://github.com/aquifer-labs/artesian"
-  version "0.8.7"
+  version "0.8.8"
   license "Apache-2.0"
 
   # One dependency-free multi-call binary (it links only OS system libraries; rustls, SQLite, and
@@ -9,14 +9,14 @@ class Artesian < Formula
   # and daemon share a single copy instead of three. No Rust toolchain, no build.
   on_macos do
     on_arm do
-      url "https://github.com/aquifer-labs/artesian/releases/download/v0.8.7/artesian-0.8.7-aarch64-apple-darwin.tar.gz"
-      sha256 "58b35c5ecf5137c3a9ea0f4827304568d2464e80780485f76fbe9b57e7f631bb"
+      url "https://github.com/aquifer-labs/artesian/releases/download/v0.8.8/artesian-0.8.8-aarch64-apple-darwin.tar.gz"
+      sha256 "cac653c8a8c4e9e8ad0fefa1da5e703490dba8e0cb5167464d33f4840e5f7b3e"
     end
   end
   on_linux do
     on_intel do
-      url "https://github.com/aquifer-labs/artesian/releases/download/v0.8.7/artesian-0.8.7-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e8c0e4d857254865cc66e97d667e11b5215bcb0ed07140780d120a87f03aa44e"
+      url "https://github.com/aquifer-labs/artesian/releases/download/v0.8.8/artesian-0.8.8-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4a7464ebbf7ea5f97bab0d5bb2f99ee1f5a3c2846310e0d755b8ca8866d36952"
     end
   end
 
